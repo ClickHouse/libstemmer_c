@@ -7,6 +7,8 @@ src_c/stem_ISO_8859_1_danish.c
 src_c/stem_ISO_8859_1_danish.h
 src_c/stem_ISO_8859_1_dutch.c
 src_c/stem_ISO_8859_1_dutch.h
+src_c/stem_ISO_8859_1_dutch_porter.c
+src_c/stem_ISO_8859_1_dutch_porter.h
 src_c/stem_ISO_8859_1_english.c
 src_c/stem_ISO_8859_1_english.h
 src_c/stem_ISO_8859_1_finnish.c
@@ -33,8 +35,6 @@ src_c/stem_ISO_8859_1_swedish.c
 src_c/stem_ISO_8859_1_swedish.h
 src_c/stem_ISO_8859_2_hungarian.c
 src_c/stem_ISO_8859_2_hungarian.h
-src_c/stem_ISO_8859_2_romanian.c
-src_c/stem_ISO_8859_2_romanian.h
 src_c/stem_KOI8_R_russian.c
 src_c/stem_KOI8_R_russian.h
 src_c/stem_UTF_8_arabic.c
@@ -49,8 +49,14 @@ src_c/stem_UTF_8_danish.c
 src_c/stem_UTF_8_danish.h
 src_c/stem_UTF_8_dutch.c
 src_c/stem_UTF_8_dutch.h
+src_c/stem_UTF_8_dutch_porter.c
+src_c/stem_UTF_8_dutch_porter.h
 src_c/stem_UTF_8_english.c
 src_c/stem_UTF_8_english.h
+src_c/stem_UTF_8_esperanto.c
+src_c/stem_UTF_8_esperanto.h
+src_c/stem_UTF_8_estonian.c
+src_c/stem_UTF_8_estonian.h
 src_c/stem_UTF_8_finnish.c
 src_c/stem_UTF_8_finnish.h
 src_c/stem_UTF_8_french.c

@@ -4,10 +4,10 @@
 # Do not edit manually.
 #
 # Modules included by this file are: arabic, armenian, basque, catalan,
-# danish, dutch, english, finnish, french, german, greek, hindi, hungarian,
-# indonesian, irish, italian, lithuanian, nepali, norwegian, porter,
-# portuguese, romanian, russian, serbian, spanish, swedish, tamil, turkish,
-# yiddish
+# danish, dutch, dutch_porter, english, esperanto, estonian, finnish, french,
+# german, greek, hindi, hungarian, indonesian, irish, italian, lithuanian,
+# nepali, norwegian, porter, portuguese, romanian, russian, serbian, spanish,
+# swedish, tamil, turkish, yiddish
 
 snowball_sources= \
   src_c/stem_UTF_8_arabic.c \
@@ -20,8 +20,12 @@ snowball_sources= \
   src_c/stem_UTF_8_danish.c \
   src_c/stem_ISO_8859_1_dutch.c \
   src_c/stem_UTF_8_dutch.c \
+  src_c/stem_ISO_8859_1_dutch_porter.c \
+  src_c/stem_UTF_8_dutch_porter.c \
   src_c/stem_ISO_8859_1_english.c \
   src_c/stem_UTF_8_english.c \
+  src_c/stem_UTF_8_esperanto.c \
+  src_c/stem_UTF_8_estonian.c \
   src_c/stem_ISO_8859_1_finnish.c \
   src_c/stem_UTF_8_finnish.c \
   src_c/stem_ISO_8859_1_french.c \
@@ -46,7 +50,6 @@ snowball_sources= \
   src_c/stem_UTF_8_porter.c \
   src_c/stem_ISO_8859_1_portuguese.c \
   src_c/stem_UTF_8_portuguese.c \
-  src_c/stem_ISO_8859_2_romanian.c \
   src_c/stem_UTF_8_romanian.c \
   src_c/stem_KOI8_R_russian.c \
   src_c/stem_UTF_8_russian.c \
@@ -73,8 +76,12 @@ snowball_headers= \
   src_c/stem_UTF_8_danish.h \
   src_c/stem_ISO_8859_1_dutch.h \
   src_c/stem_UTF_8_dutch.h \
+  src_c/stem_ISO_8859_1_dutch_porter.h \
+  src_c/stem_UTF_8_dutch_porter.h \
   src_c/stem_ISO_8859_1_english.h \
   src_c/stem_UTF_8_english.h \
+  src_c/stem_UTF_8_esperanto.h \
+  src_c/stem_UTF_8_estonian.h \
   src_c/stem_ISO_8859_1_finnish.h \
   src_c/stem_UTF_8_finnish.h \
   src_c/stem_ISO_8859_1_french.h \
@@ -99,7 +106,6 @@ snowball_headers= \
   src_c/stem_UTF_8_porter.h \
   src_c/stem_ISO_8859_1_portuguese.h \
   src_c/stem_UTF_8_portuguese.h \
-  src_c/stem_ISO_8859_2_romanian.h \
   src_c/stem_UTF_8_romanian.h \
   src_c/stem_KOI8_R_russian.h \
   src_c/stem_UTF_8_russian.h \
